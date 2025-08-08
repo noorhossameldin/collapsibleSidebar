@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Collapsible Sidebar</title>
+  <link rel="stylesheet" href="styles.css">
+  <!-- Icons from Font Awesome CDN -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+  <!-- Sidebar -->
+  <div id="sidebar" class="sidebar">
+    <div class="logo">
+      <i class="fa-solid fa-circle-user"></i>
+      <span class="logo-text">Profile</span>
+    </div>
+    <ul class="links">
+      <li><i class="fa-solid fa-house"></i> <span>Home</span></li>
+      <li><i class="fa-solid fa-user"></i> <span>Profile</span></li>
+      <li><i class="fa-solid fa-envelope"></i> <span>Messages</span></li>
+      <li><i class="fa-solid fa-gear"></i> <span>Settings</span></li>
+      <li><i class="fa-solid fa-right-from-bracket"></i> <span>Logout</span></li>
+    </ul>
+  </div>
+
+  <!-- Toggle Button -->
+  <button id="toggle-btn" class="toggle-btn">
+    <i class="fa-solid fa-bars"></i>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
